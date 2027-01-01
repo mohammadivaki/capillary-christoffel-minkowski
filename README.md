@@ -1,6 +1,6 @@
 # Formalization of `HIS25`
 
-> **Version formalized** · Page, theorem and equation numbers refer to the authors’ 26-page manuscript. <sub>[pdf](cCM.pdf)</sub>
+> **Version formalized** · Page, theorem and equation numbers refer to the authors’ 26-page manuscript. [pdf](cCM.pdf)
 
 Lean 4 (`v4.37.0`) formalization of *Capillary Christoffel–Minkowski problem* by Yingxiang Hu, Mohammad N. Ivaki and Julian Scheuer.
 
@@ -10,7 +10,7 @@ Lean 4 (`v4.37.0`) formalization of *Capillary Christoffel–Minkowski problem* 
 
 - **Title** · *Capillary Christoffel–Minkowski problem*
 - **Authors** · Yingxiang Hu, Mohammad N. Ivaki and Julian Scheuer
-- **Source** · Authors’ manuscript (2025) · <sub>[pdf](cCM.pdf)</sub> · [Source record](formalization.yaml)
+- **Source** · Authors’ manuscript (2025) · [pdf](cCM.pdf) · [Source record](formalization.yaml)
 - **License of the earlier preprint** · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **Adaptation** · The Lean proofs and documentation were prepared with AI assistance. The [proof guide](PROOFS.md) follows the manuscript section by section.
 - **Formalization license** · The repository specifies no separate license for the original Lean code. The repository includes the [Apache License 2.0](LICENSES/Apache-2.0.txt) for the portions covered by it.

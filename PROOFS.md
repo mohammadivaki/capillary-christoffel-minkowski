@@ -1,6 +1,6 @@
 # Proofs in Lean for HIS25
 
-The numbering and page references follow Yingxiang Hu, Mohammad N. Ivaki and Julian Scheuer, *Capillary Christoffel–Minkowski problem* <sub>[pdf](cCM.pdf)</sub>. [CapillaryCM.lean](CapillaryCM.lean) imports the proofs. [Statements.lean](CapillaryCM/Statements.lean) gives the hypotheses and conclusions of Theorems 1.2 and 1.3 on the spherical cap.
+The numbering and page references follow Yingxiang Hu, Mohammad N. Ivaki and Julian Scheuer, *Capillary Christoffel–Minkowski problem* [pdf](cCM.pdf). [CapillaryCM.lean](CapillaryCM.lean) imports the proofs. [Statements.lean](CapillaryCM/Statements.lean) gives the hypotheses and conclusions of Theorems 1.2 and 1.3 on the spherical cap.
 
 ## §1 · The problem and the main results, pp. 1–5
 
