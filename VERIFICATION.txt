@@ -1,6 +1,6 @@
 Capillary Christoffel–Minkowski problem
 Yingxiang Hu, Mohammad N. Ivaki and Julian Scheuer
-Authors’ revised manuscript, 26 pages. See formalization.yaml for the source checksums.
+cCM.pdf, 26 pages. See formalization.yaml for the source checksums.
 
 Lean (version 4.37.0, arm64-apple-darwin24.6.0, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)
 
@@ -205,10 +205,13 @@ ranges in cCM.tex. All 274 Lean declarations in formalization.yaml
 were checked against their modules and source lines. The proof references
 match 1294 dependency checks for 69 proofs in Verify.lean.
 
-Both revised statements were checked with smooth supports and acute
-contact angles. Theorem 3.1 derives smoothness of the positive datum
+Theorems 3.1 and 4.4 were checked for smooth supports and acute contact
+angles. Theorem 3.1 derives smoothness of the positive datum
 from the equation. The checks include the internal results
 CapillaryCM.Round.Internal.full_rank and CapillaryCM.Round.Internal.weak_body.
+
+Companion library (capillary_lp)
+-------------------------------
 
 The dependency capillary_lp is pinned to
 f17797926fac88e2a7700a87b50fe28fe850b48a. All 658 checksums matched.

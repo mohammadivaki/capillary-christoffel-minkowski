@@ -4,7 +4,7 @@ paper:
     - "Yingxiang Hu"
     - "Mohammad N. Ivaki"
     - "Julian Scheuer"
-  version: "Authors' revised manuscript, 26 pages"
+  version: "Authors' manuscript, 26 pages"
   pdf: "cCM.pdf"
   tex: "cCM.tex"
   pdf_sha256: "9a1b76e8487a526bd0836950906ce5a608e8d8312d3fd18d8fb1e9cea905cfc8"
