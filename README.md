@@ -1,6 +1,6 @@
 # Formalization of `HIS25`
 
-> **Version formalized** · Page, theorem and equation numbers refer to the authors’ 26-page manuscript. [pdf](cCM.pdf)
+> **Version formalized** · The [authors’ manuscript](cCM.pdf) (2025), 26 pages. Numbering and page references follow this edition.
 
 Lean 4 (`v4.37.0`) formalization of *Capillary Christoffel–Minkowski problem* by Yingxiang Hu, Mohammad N. Ivaki and Julian Scheuer.
 
@@ -10,7 +10,7 @@ Lean 4 (`v4.37.0`) formalization of *Capillary Christoffel–Minkowski problem* 
 
 - **Title** · *Capillary Christoffel–Minkowski problem*
 - **Authors** · Yingxiang Hu, Mohammad N. Ivaki and Julian Scheuer
-- **Source** · Authors’ manuscript (2025) · [pdf](cCM.pdf) · [Source record](formalization.yaml)
+- **Source** · Authors’ manuscript (2025) · [PDF](cCM.pdf) · [Source record](formalization.yaml)
 - **License of the earlier preprint** · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **Adaptation** · The Lean proofs and documentation were prepared with AI assistance. The [proof guide](PROOFS.md) follows the manuscript section by section.
 - **Formalization license** · The repository specifies no separate license for the original Lean code. The repository includes the [Apache License 2.0](LICENSES/Apache-2.0.txt) for the portions covered by it.
@@ -32,14 +32,14 @@ For $0<\theta<\pi/2$ and $1\leq k<n$, we prescribe the $k$-th elementary symmetr
 
 ## Source Correspondence
 
-The [proof guide](PROOFS.md) covers all 23 numbered items. The [source record](formalization.yaml) gives the page, the lines in `cCM.tex` and the corresponding Lean declarations in the namespace `CapillaryCM`. See [Statements.lean](CapillaryCM/Statements.lean) for [Theorem 1.2](CapillaryCM/Statements.lean#L39) and [Theorem 1.3](CapillaryCM/Statements.lean#L57) with the hypotheses and geometric conclusions written out.
+The [proof guide](PROOFS.md) covers all 23 numbered items. The [source record](formalization.yaml) lists the page, the lines in `cCM.tex` and the corresponding Lean declarations in the namespace `CapillaryCM`. See [Statements.lean](CapillaryCM/Statements.lean) for [Theorem 1.2](CapillaryCM/Statements.lean#L39) and [Theorem 1.3](CapillaryCM/Statements.lean#L57) with the hypotheses and geometric conclusions written out.
 
 <details>
 <summary>§§1–2 · Capillary hypersurfaces in the half-space, pp. 1–6</summary>
 
-- Theorems 1.1–1.3 · [Capillary area measure](CapillaryCM/Round/Area.lean#L50), [the regular case on p. 3](CapillaryCM/Round/RegularArea.lean#L62), [principal radii at the inverse capillary Gauss map](CapillaryCM/Geometry.lean#L25) and [the geometric equation](CapillaryCM/Geometry.lean#L29).
+- **Theorems 1.1–1.3** · [Capillary area measure](CapillaryCM/Round/Area.lean#L50), [the regular case on p. 3](CapillaryCM/Round/RegularArea.lean#L62), [principal radii at the inverse capillary Gauss map](CapillaryCM/Geometry.lean#L25) and [the geometric equation](CapillaryCM/Geometry.lean#L29).
 - [Lemma 2.1](CapillaryCM/Round/Inverse.lean#L28) · The Gauss map is a diffeomorphism onto the spherical cap.
-- Lemma 2.2 · The [inverse parametrization](CapillaryCM/Round/Inverse.lean#L74), the [Robin condition](CapillaryCM/Round/Inverse.lean#L97) and the [principal radii](CapillaryCM/Round/Radii.lean#L79).
+- **Lemma 2.2** · The [inverse parametrization](CapillaryCM/Round/Inverse.lean#L74), the [Robin condition](CapillaryCM/Round/Inverse.lean#L97) and the [principal radii](CapillaryCM/Round/Radii.lean#L79).
 - [Definition 2.3](CapillaryCM/Round/Chart.lean#L35) · Capillary functions. The [integral identity on p. 6](CapillaryCM/Round/HorizontalMoment.lean#L57) implies the [necessary moment conditions](CapillaryCM/Round/HorizontalMoment.lean#L75).
 - [Lemma 2.4](CapillaryCM/Round/Chart.lean#L108) · The mixed tangential and conormal components of the Hessian vanish on the boundary.
 - [Theorem 2.5](CapillaryCM/Round/Operator.lean#L96) · The gradient of the homogeneous extension parametrizes the hypersurface. The [construction](CapillaryCM/Realization.lean#L51) includes the support function of the base and the embedded boundary.
@@ -73,12 +73,14 @@ The [proof guide](PROOFS.md) covers all 23 numbered items. The [source record](f
 - [Theorem 5.3](CapillaryCM/PathTheorem.lean#L53) · The [minimizing translations](CapillaryCM/PathTheorem.lean#L26) depend continuously on the parameter. The resulting path satisfies the horizontal moment conditions.
 - [Lemma 5.4](CapillaryCM/Round/Kernel.lean#L51) · Equality in the [local Aleksandrov–Fenchel inequality](CapillaryCM/Round/LocalInequality.lean#L34) determines the kernel of the [linearized operator](CapillaryCM/Round/FirstVariation.lean#L70).
 - The map $\Phi(s)=\sigma_k(\tau^\sharp[s])$ is [locally invertible in the spaces with zero horizontal moments](CapillaryCM/Holder/OnCap.lean#L64) and [in the even spaces](CapillaryCM/Holder/OnCap.lean#L77) at every $s$ with $\tau[s]>0$.
-- The continuity method · [The determinant](CapillaryCM/DeterminantPath.lean#L43), [even data](CapillaryCM/Even.lean#L82) and [general data](CapillaryCM/Existence.lean#L48). See [the normalized solvability set](CapillaryCM/Holder/Classes.lean#L40), [the even solvability set](CapillaryCM/Holder/Classes.lean#L45) and the [uniform lower bound for the normalized supports](CapillaryCM/Existence.lean#L27).
-- Uniqueness · The [ratios of mixed volumes](CapillaryCM/VolumeSequence.lean#L40), [(5.2)](CapillaryCM/VolumeSequence.lean#L45), the [integral inequality](CapillaryCM/Round/MixedIntegral.lean#L43) and [uniqueness up to translation](CapillaryCM/Round/Equality.lean#L57).
+- **The continuity method** · [The determinant](CapillaryCM/DeterminantPath.lean#L43), [even data](CapillaryCM/Even.lean#L82) and [general data](CapillaryCM/Existence.lean#L48). See [the normalized solvability set](CapillaryCM/Holder/Classes.lean#L40), [the even solvability set](CapillaryCM/Holder/Classes.lean#L45) and the [uniform lower bound for the normalized supports](CapillaryCM/Existence.lean#L27).
+- **Uniqueness** · The [ratios of mixed volumes](CapillaryCM/VolumeSequence.lean#L40), [(5.2)](CapillaryCM/VolumeSequence.lean#L45), the [integral inequality](CapillaryCM/Round/MixedIntegral.lean#L43) and [uniqueness up to translation](CapillaryCM/Round/Equality.lean#L57).
 
 </details>
 
 ## Formalization Notes
+
+### Theorem 1.1
 
 For smooth data and acute contact angles, the [Lean formalization](CapillaryCM.lean) also proves [Theorem 1.1](CapillaryCM/Statements.lean#L26) ($k=n$), due to [Mei, Wang and Weng](https://doi.org/10.1016/j.aim.2025.110230).
 
@@ -86,19 +88,21 @@ For smooth data and acute contact angles, the [Lean formalization](CapillaryCM.l
 
 With [elan](https://github.com/leanprover/elan) installed, run the following commands at the repository root.
 
-1. `lake exe cache get`
-2. `lake build CapillaryCM`
-3. `lake env lean Verify.lean`
-4. `lake env lean --run Replay.lean`
+```sh
+lake exe cache get
+lake build CapillaryCM
+lake env lean Verify.lean
+lake env lean --run Replay.lean
+```
 
 The [toolchain](lean-toolchain) selects Lean 4.37.0. The [Lake configuration](lakefile.toml) pins the companion project [Capillary L<sub>p</sub>-Christoffel–Minkowski problem](https://github.com/mohammadivaki/capillary-lp-christoffel-minkowski/tree/f17797926fac88e2a7700a87b50fe28fe850b48a). The [manifest](lake-manifest.json) also pins [PaperLib](https://github.com/google-deepmind/formal-papers), [TauCeti](https://github.com/TauCetiProject/TauCeti) and [mathlib](https://github.com/leanprover-community/mathlib4).
 
-[Verify.lean](Verify.lean) checks all 4,238 declaration entries, including 3,505 theorems, in 380 modules. It traces [1,294 dependencies in 69 proofs](Verify.lean#L99-L1482). No proof contains `sorry` or `admit`. There are no custom axioms. The only axiom dependencies are `propext`, `Classical.choice` and `Quot.sound`.
+[Verify.lean](Verify.lean) checks all 4,238 declaration entries, including 3,505 theorems, in 380 modules. It traces [1,294 dependencies in 69 proofs](Verify.lean#L99-L1482). No proof contains `sorry` or `admit`. There are no custom axioms. The only axioms used are `propext`, `Classical.choice` and `Quot.sound`.
 
 [Replay.lean](Replay.lean) rechecks 4,235 distinct declarations in the Lean kernel. The other three entries are identical repetitions. See the [verification transcript](VERIFICATION.txt) and [checksums](SHA256SUMS).
 
 <details>
-<summary>Inspect the theorem statements and axioms in Lean</summary>
+<summary>Inspect the main results in Lean</summary>
 
 ```lean
 import CapillaryCM
@@ -115,6 +119,7 @@ open CapillaryCM
 #check Round.theorem_4_4
 #check theorem_5_3
 #check Round.lemma_5_4
+
 #print axioms theorem_1_2
 #print axioms theorem_1_3
 ```
