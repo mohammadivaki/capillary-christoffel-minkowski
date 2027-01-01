@@ -1,0 +1,19 @@
+name = "capillary_christoffel_minkowski"
+version = "0.1.0"
+defaultTargets = ["CapillaryCM"]
+platformIndependent = true
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "capillary_lp"
+git = "https://github.com/mohammadivaki/capillary-lp-christoffel-minkowski.git"
+rev = "f17797926fac88e2a7700a87b50fe28fe850b48a"
+
+[[lean_lib]]
+name = "CapillaryCM"
+allowNonModules = true

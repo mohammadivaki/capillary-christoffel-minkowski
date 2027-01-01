@@ -1,0 +1,221 @@
+Capillary Christoffel–Minkowski problem
+Yingxiang Hu, Mohammad N. Ivaki and Julian Scheuer
+Authors’ revised manuscript, 26 pages. See formalization.yaml for the source checksums.
+
+Lean (version 4.37.0, arm64-apple-darwin24.6.0, commit 8ace68f13a4e75a6379035dc8cb6366221ca8c1d, Release)
+
+The three commands below exited with code 0. Lake rebuilt the affected
+modules using the local cache. The 12 dependency revisions matched
+lake-manifest.json.
+
+$ lake build CapillaryCM
+Build completed successfully (16007 jobs).
+
+$ lake env lean Verify.lean
+Checked 4238 declarations, including 3505 theorems, in 380 modules.
+Axioms used by the library: [Quot.sound, Classical.choice, propext]
+Checked 36 proof dependencies of CapillaryCM.theorem_1_1.
+Checked 168 proof dependencies of CapillaryCM.theorem_1_2.
+Checked 255 proof dependencies of CapillaryCM.theorem_1_3.
+Checked 147 proof dependencies of CapillaryCM.smooth_minkowski.
+Checked 9 proof dependencies of CapillaryCM.Round.necessary.
+Checked 9 proof dependencies of CapillaryCM.Round.theorem_2_5.
+Checked 7 proof dependencies of CapillaryCM.Round.Internal.full_rank.
+Checked 50 proof dependencies of CapillaryCM.Round.theorem_3_1.
+Checked 4 proof dependencies of CapillaryCM.Round.lemma_4_1_sup.
+Checked 16 proof dependencies of CapillaryCM.Round.lemma_4_3.
+Checked 17 proof dependencies of CapillaryCM.Round.theorem_4_4.
+Checked 4 proof dependencies of CapillaryCM.Round.remark_4_5.
+Checked 11 proof dependencies of CapillaryCM.Round.lemma_4_6_top.
+Checked 13 proof dependencies of CapillaryCM.Round.lemma_4_8.
+Checked 2 proof dependencies of CapillaryCM.Round.lemma_4_9.
+Checked 29 proof dependencies of CapillaryCM.Round.proposition_4_10.
+Checked 16 proof dependencies of CapillaryCM.Round.theorem_5_2.
+Checked 27 proof dependencies of CapillaryCM.theorem_5_3.
+Checked 2 proof dependencies of CapillaryCM.Round.linearized_Qk.
+Checked 26 proof dependencies of CapillaryCM.Round.capillary_af.
+Checked 13 proof dependencies of CapillaryCM.Round.lemma_5_4.
+Checked 1 proof dependencies of CapillaryCM.Round.Qk_eq.
+Checked 7 proof dependencies of CapillaryCM.Minkowski.Approximants.trace_bound.
+Checked 5 proof dependencies of CapillaryCM.Round.weak_support_limits.
+Checked 25 proof dependencies of CapillaryCM.Round.unique_support.
+Checked 4 proof dependencies of CapillaryLp.FullDisk.elementary_inverse.
+Checked 5 proof dependencies of CapillaryLp.DiskSpace.even_local_inverse.
+Checked 7 proof dependencies of CapillaryLp.DiskSpace.even_order_inverse.
+Checked 7 proof dependencies of CapillaryLp.FullDisk.moment_inverse.
+Checked 13 proof dependencies of CapillaryLp.FullDisk.range_iff_balanced.
+Checked 3 proof dependencies of CapillaryCM.theorem_1_2_on_cap.
+Checked 3 proof dependencies of CapillaryCM.theorem_1_3_on_cap.
+Checked 4 proof dependencies of CapillaryCM.Round.area_density.
+Checked 3 proof dependencies of CapillaryCM.Round.lemma_2_1.
+Checked 3 proof dependencies of CapillaryCM.Round.lemma_2_2_position.
+Checked 3 proof dependencies of CapillaryCM.Round.lemma_2_2_boundary.
+Checked 4 proof dependencies of CapillaryCM.Round.lemma_2_2_radii.
+Checked 4 proof dependencies of CapillaryCM.Round.lemma_2_4.
+Checked 3 proof dependencies of CapillaryCM.Round.lemma_4_2.
+Checked 5 proof dependencies of CapillaryCM.Round.entropy_variations.
+Checked 10 proof dependencies of CapillaryCM.Round.lemma_4_6.
+Checked 3 proof dependencies of CapillaryCM.Round.remark_4_7.
+Checked 7 proof dependencies of CapillaryCM.Round.lemma_5_1.
+Checked 20 proof dependencies of CapillaryCM.Round.minkowski_inequality.
+Checked 6 proof dependencies of CapillaryCM.volumeSequence_5_2.
+Checked 7 proof dependencies of CapillaryCM.volumeSequence_equality.
+Checked 20 proof dependencies of CapillaryCM.mixed_integral_power.
+Checked 3 proof dependencies of CapillaryCM.Round.capillary_af_acute.
+Checked 5 proof dependencies of CapillaryCM.Round.kernel_iff.
+Checked 18 proof dependencies of CapillaryCM.Holder.moment_inverse_on_cap.
+Checked 18 proof dependencies of CapillaryCM.Holder.even_inverse_on_cap.
+Checked 7 proof dependencies of CapillaryCM.Round.linearized_balanced.
+Checked 44 proof dependencies of CapillaryCM.Path.closed_support.
+Checked 41 proof dependencies of CapillaryCM.even_closed_support.
+Checked 26 proof dependencies of CapillaryCM.Family.uniform_c2.
+Checked 4 proof dependencies of CapillaryCM.Family.lemma_4_6.
+Checked 6 proof dependencies of CapillaryCM.Family.jet_bound.
+Checked 4 proof dependencies of CapillaryCM.HasVolume.positive_translation.
+Checked 11 proof dependencies of CapillaryCM.Round.RankData.eq_3_2.
+Checked 9 proof dependencies of CapillaryCM.homotopy_solutions.
+Checked 5 proof dependencies of CapillaryCM.Path.support_lower_on_cap.
+Checked 3 proof dependencies of CapillaryCM.smooth_minkowski_on_cap.
+Checked 3 proof dependencies of CapillaryCM.theorem_1_1_on_cap.
+Checked 8 proof dependencies of CapillaryCM.smooth_minkowski_agreement.
+Checked 11 proof dependencies of CapillaryCM.Round.horizontal_moment_identity.
+Checked 5 proof dependencies of CapillaryCM.Realizes.balanced.
+Checked 7 proof dependencies of CapillaryCM.Round.regular_measure_iff.
+Checked 4 proof dependencies of CapillaryCM.Surface.area_density.
+Checked 9 proof dependencies of CapillaryCM.capillary_minkowski_measure.
+The three proofs in §5 are independent of the supplement.
+'CapillaryCM.theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.theorem_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.theorem_1_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.smooth_minkowski' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.area_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.lemma_2_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.lemma_2_2_position' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.lemma_2_2_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.lemma_2_2_radii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.lemma_2_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.theorem_2_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.theorem_3_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.Internal.full_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.lemma_4_1_sup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.lemma_4_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.lemma_4_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.entropy_variations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.theorem_4_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.Internal.weak_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.weak_support_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.remark_4_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.lemma_4_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.lemma_4_6_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.remark_4_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.lemma_4_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.lemma_4_9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.proposition_4_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.lemma_5_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.theorem_5_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.theorem_5_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.path_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.path_strict_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.model_solution_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.discriminant_permutations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.linearized_Qk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.capillary_af' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.lemma_5_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.Qk_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.eq_3_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.RankData.eq_3_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.attained_iff_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryLp.DiskSpace.attained_even_iff_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.minkowski_inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.unique_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryLp.DiskSpace.even_local_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryLp.FullDisk.elementary_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.cone_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.lifted_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.radius_of_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Minkowski.nonobtuse_inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryLp.DiskSpace.even_order_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryLp.FullDisk.moment_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Holder.linear_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Path.all_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.symmetric_all_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.self_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryLp.FullDisk.range_iff_balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.mem_momentSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.mem_evenSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.theorem_1_2_on_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.theorem_1_3_on_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.balanced_robin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.volumeSequence_5_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.volumeSequence_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.solid_homothetic_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.mixed_integral_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.capillary_af_acute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.kernel_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Alexandrov.disk_inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Alexandrov.Reference.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Holder.moment_inverse_on_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Holder.even_inverse_on_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Holder.LocalPhi.solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Holder.LocalPhi.transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.linearized_balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.self_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Path.closed_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.even_closed_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.LimitEquation.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.limit_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.cap_support_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.cap_support_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.rim_principal_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.rho_principal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.tangential_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.rho_rim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.rho_rim_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.steiner_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Family.cap_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Family.uniform_c2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.TangentFrame.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.RankData.eq_3_2_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.RankData.eq_3_2_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Path.support_lower_on_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.homotopy_solutions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.smooth_minkowski_on_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.theorem_1_1_on_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Surface.curvatures_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.smooth_minkowski_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.horizontal_moment_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Realizes.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Round.regular_measure_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.Surface.area_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapillaryCM.capillary_minkowski_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+$ lake env lean --run Replay.lean
+Found 3 repeated entries with identical declarations.
+Declarations identical to external imports: 0.
+Replaying 380 modules over 97 direct external imports.
+Kernel replay passed for 4235 declarations.
+Lean omitted 0 runtime implementations.
+
+Additional checks
+-----------------
+
+The 23 numbered items match the page numbers in cCM.pdf and the source
+ranges in cCM.tex. All 274 Lean declarations in formalization.yaml
+were checked against their modules and source lines. The proof references
+match 1294 dependency checks for 69 proofs in Verify.lean.
+
+Both revised statements were checked with smooth supports and acute
+contact angles. Theorem 3.1 derives smoothness of the positive datum
+from the equation. The checks include the internal results
+CapillaryCM.Round.Internal.full_rank and CapillaryCM.Round.Internal.weak_body.
+
+The dependency capillary_lp is pinned to
+f17797926fac88e2a7700a87b50fe28fe850b48a. All 658 checksums matched.
+The counts below are from the separate audit at this revision.
+
+Checked 8410 declarations, including 6919 theorems, in 647 modules.
+Found 14 repeated entries with identical declarations.
+Replaying 647 modules over 105 direct external imports.
+Kernel replay passed for 8388 declarations.
+Lean omitted 8 runtime implementations.

@@ -1,0 +1,1138 @@
+paper:
+  title: "Capillary Christoffel–Minkowski problem"
+  authors:
+    - "Yingxiang Hu"
+    - "Mohammad N. Ivaki"
+    - "Julian Scheuer"
+  version: "Authors' revised manuscript, 26 pages"
+  pdf: "cCM.pdf"
+  tex: "cCM.tex"
+  pdf_sha256: "9a1b76e8487a526bd0836950906ce5a608e8d8312d3fd18d8fb1e9cea905cfc8"
+  tex_sha256: "dd627ab66472d8ab715278e86cd23f3710730f3434b3c9e37a9cc7777317396a"
+  pages: 26
+  tex_ranges: "Inclusive line numbers in cCM.tex, starting at line 1"
+  earlier_preprint: "2504.09320v1"
+
+formalization:
+  lean_version: "leanprover/lean4:v4.37.0"
+  capillary_lp_rev: "f17797926fac88e2a7700a87b50fe28fe850b48a"
+  paperlib_rev: "7f25530861ff70bbdf0eaaf1e2710275dd63c378"
+  tauceti_rev: "8da081f38942c3b2b4930ac863f772106d6ef9d8"
+  mathlib_rev: "b19a33db3379b26e9dd8e640ee93c4f0548fca0a"
+  library: "CapillaryCM"
+  manuscript_import: "CapillaryCM.Paper"
+  supplement_import: "CapillaryCM.Minkowski"
+  library_modules: 380
+  source_lines: 36147
+  numbered_items: 23
+  declaration_entries: 4238
+  theorem_entries: 3505
+  identical_repetitions: 3
+  runtime_implementations: 0
+  kernel_replayed: 4235
+  proof_audit: "Verify.lean"
+  proofs_traced: 69
+  proof_dependencies_checked: 1294
+  declaration_references_checked: 274
+  sorry_count: 0
+  admit_count: 0
+  custom_axioms: []
+  axioms_used: ["propext", "Classical.choice", "Quot.sound"]
+  verification_command: "lake build CapillaryCM && lake env lean Verify.lean && lake env lean --run Replay.lean"
+
+results:
+  - paper_ref: "Theorem 1.1"
+    page: 3
+    tex_lines: [306, 316]
+    tex_label: "Min P"
+    cited_from: "MWW25"
+    scope_of_tex_proof: "Smooth data, acute angle"
+    tex_proof_lines: [[1033, 1068], [1111, 1135]]
+    declarations:
+      - name: "CapillaryCM.theorem_1_1"
+        file: "CapillaryCM/Minkowski/Theorem.lean"
+        line: 32
+        verify_line: 100
+        proof_dependencies: 36
+      - name: "CapillaryCM.theorem_1_1_on_cap"
+        file: "CapillaryCM/Minkowski/SmoothCase.lean"
+        line: 81
+        verify_line: 1409
+        proof_dependencies: 3
+      - name: "CapillaryCM.smooth_minkowski"
+        file: "CapillaryCM/FirstCases.lean"
+        line: 68
+        verify_line: 562
+        proof_dependencies: 147
+      - name: "CapillaryCM.smooth_minkowski_on_cap"
+        file: "CapillaryCM/Statements.lean"
+        line: 26
+        verify_line: 1405
+        proof_dependencies: 3
+      - name: "CapillaryCM.Surface.curvatures_eq"
+        file: "CapillaryCM/Minkowski/SmoothCase.lean"
+        line: 46
+      - name: "CapillaryCM.Surface.gauss_eq"
+        file: "CapillaryCM/Minkowski/SmoothCase.lean"
+        line: 59
+      - name: "CapillaryCM.smooth_minkowski_agreement"
+        file: "CapillaryCM/Minkowski/SmoothCase.lean"
+        line: 73
+        verify_line: 1413
+        proof_dependencies: 8
+      - name: "CapillaryCM.Minkowski.existence"
+        file: "CapillaryCM/Minkowski/Existence.lean"
+        line: 29
+      - name: "CapillaryCM.Minkowski.uniqueness"
+        file: "CapillaryCM/Minkowski/Uniqueness.lean"
+        line: 47
+      - name: "CapillaryCM.Round.area_density"
+        file: "CapillaryCM/Round/Area.lean"
+        line: 50
+        verify_line: 1073
+        proof_dependencies: 4
+      - name: "CapillaryCM.Minkowski.Approximants.trace_bound"
+        file: "CapillaryCM/Minkowski/Trace.lean"
+        line: 74
+        verify_line: 984
+        proof_dependencies: 7
+      - name: "CapillaryCM.Minkowski.acute_sequence"
+        file: "CapillaryCM/Minkowski/Angles.lean"
+        line: 37
+      - name: "CapillaryCM.Minkowski.UnitFamily.limit"
+        file: "CapillaryCM/Minkowski/Compactness.lean"
+        line: 79
+      - name: "CapillaryCM.Surface.StrictSupport.reconstruct"
+        file: "CapillaryCM/Surface/Reconstruction.lean"
+        line: 22
+      - name: "CapillaryCM.Minkowski.nonobtuse_inequality"
+        file: "CapillaryCM/Minkowski/AngleLimit.lean"
+        line: 24
+      - name: "CapillaryCM.determinant_path"
+        file: "CapillaryCM/DeterminantPath.lean"
+        line: 32
+      - name: "CapillaryCM.Round.regular_measure_iff"
+        file: "CapillaryCM/Round/RegularArea.lean"
+        line: 62
+        verify_line: 1440
+        proof_dependencies: 7
+      - name: "CapillaryCM.Round.HasDensity.unique"
+        file: "CapillaryCM/Round/Density.lean"
+        line: 53
+      - name: "CapillaryCM.Surface.area_density"
+        file: "CapillaryCM/Minkowski/Area.lean"
+        line: 61
+        verify_line: 1448
+        proof_dependencies: 4
+      - name: "CapillaryCM.Surface.density_iff"
+        file: "CapillaryCM/Minkowski/Area.lean"
+        line: 103
+      - name: "CapillaryCM.capillary_minkowski_measure"
+        file: "CapillaryCM/Minkowski/Measure.lean"
+        line: 64
+        verify_line: 1453
+        proof_dependencies: 9
+  - paper_ref: "Theorem 1.2"
+    page: 4
+    tex_lines: [330, 347]
+    tex_label: "CM-thm"
+    tex_proof_lines: [[1033, 1054], [1070, 1135]]
+    declarations:
+      - name: "CapillaryCM.theorem_1_2"
+        file: "CapillaryCM/FirstCases.lean"
+        line: 30
+        verify_line: 137
+        proof_dependencies: 168
+      - name: "CapillaryCM.EvenData"
+        file: "CapillaryCM/CapData.lean"
+        line: 43
+      - name: "CapillaryCM.EvenSolution"
+        file: "CapillaryCM/Geometry.lean"
+        line: 32
+      - name: "CapillaryCM.theorem_1_2_chart"
+        file: "CapillaryCM/Even.lean"
+        line: 82
+      - name: "CapillaryCM.theorem_1_2_on_cap"
+        file: "CapillaryCM/Statements.lean"
+        line: 39
+        verify_line: 1065
+        proof_dependencies: 3
+      - name: "CapillaryCM.even_continuation"
+        file: "CapillaryCM/Even.lean"
+        line: 57
+      - name: "CapillaryCM.evenSet"
+        file: "CapillaryCM/Holder/Classes.lean"
+        line: 45
+      - name: "CapillaryCM.mem_evenSet"
+        file: "CapillaryCM/Holder/Sphere.lean"
+        line: 69
+      - name: "CapillaryLp.DiskSpace.Continuation.even_neighborhood"
+        file: "CapillaryCM/EvenOpen.lean"
+        line: 17
+      - name: "CapillaryLp.DiskSpace.even_inverse_of_kernel"
+        file: "CapillaryCM/Holder/Even.lean"
+        line: 46
+      - name: "CapillaryCM.symmetric_closed"
+        file: "CapillaryCM/EvenClosed.lean"
+        line: 45
+      - name: "CapillaryCM.HasVolume.positive_even"
+        file: "CapillaryCM/Compactness.lean"
+        line: 70
+      - name: "CapillaryCM.symmetric_all_orders"
+        file: "CapillaryCM/EvenClosed.lean"
+        line: 64
+      - name: "CapillaryCM.Solution.even_unique"
+        file: "CapillaryCM/Comparison.lean"
+        line: 56
+      - name: "CapillaryCM.Holder.even_inverse_on_cap"
+        file: "CapillaryCM/Holder/OnCap.lean"
+        line: 77
+        verify_line: 1219
+        proof_dependencies: 18
+      - name: "CapillaryCM.Holder.even_domain"
+        file: "CapillaryCM/Holder/EvenSpaces.lean"
+        line: 28
+      - name: "CapillaryCM.Holder.even_target"
+        file: "CapillaryCM/Holder/EvenSpaces.lean"
+        line: 45
+      - name: "CapillaryCM.Holder.even_phi_of_kernel"
+        file: "CapillaryCM/Holder/EvenPhi.lean"
+        line: 44
+      - name: "CapillaryCM.even_closed_support"
+        file: "CapillaryCM/EvenClosed.lean"
+        line: 26
+        verify_line: 1291
+        proof_dependencies: 41
+      - name: "CapillaryCM.Converges"
+        file: "CapillaryCM/LimitJets.lean"
+        line: 23
+      - name: "CapillaryCM.Converges.even"
+        file: "CapillaryCM/LimitJets.lean"
+        line: 39
+      - name: "CapillaryCM.cap_support_body"
+        file: "CapillaryCM/LimitSupport.lean"
+        line: 31
+      - name: "CapillaryCM.cap_support_uniform"
+        file: "CapillaryCM/LimitSupport.lean"
+        line: 41
+      - name: "CapillaryCM.cap_support_limit"
+        file: "CapillaryCM/LimitSupport.lean"
+        line: 63
+      - name: "CapillaryCM.affine_support_iff"
+        file: "CapillaryCM/LimitSupport.lean"
+        line: 51
+      - name: "CapillaryLp.DiskSpace.even_local_inverse"
+        file: "CapillaryCM/EvenInverse.lean"
+        line: 66
+        verify_line: 1029
+        proof_dependencies: 5
+      - name: "CapillaryLp.DiskSpace.even_order_inverse"
+        file: "CapillaryCM/Holder/Even.lean"
+        line: 77
+        verify_line: 1035
+        proof_dependencies: 7
+  - paper_ref: "Theorem 1.3"
+    page: 4
+    tex_lines: [353, 366]
+    tex_label: "CM-thm1"
+    tex_proof_lines: [[1046, 1054], [1111, 1135], [1138, 1144]]
+    declarations:
+      - name: "CapillaryCM.theorem_1_3"
+        file: "CapillaryCM/Main.lean"
+        line: 27
+        verify_line: 306
+        proof_dependencies: 255
+      - name: "CapillaryCM.GeneralData"
+        file: "CapillaryCM/CapData.lean"
+        line: 49
+      - name: "CapillaryCM.Realizes"
+        file: "CapillaryCM/Geometry.lean"
+        line: 29
+      - name: "CapillaryCM.theorem_1_3_chart"
+        file: "CapillaryCM/Existence.lean"
+        line: 48
+      - name: "CapillaryCM.unique_translation"
+        file: "CapillaryCM/FirstCases.lean"
+        line: 39
+      - name: "CapillaryCM.theorem_1_3_on_cap"
+        file: "CapillaryCM/Statements.lean"
+        line: 57
+        verify_line: 1069
+        proof_dependencies: 3
+      - name: "CapillaryCM.model_solution"
+        file: "CapillaryCM/ModelDatum.lean"
+        line: 44
+      - name: "CapillaryCM.model_solution_unique"
+        file: "CapillaryCM/ModelDatum.lean"
+        line: 48
+      - name: "CapillaryCM.continuation_path"
+        file: "CapillaryCM/ContinuationPath.lean"
+        line: 44
+      - name: "CapillaryCM.momentSet"
+        file: "CapillaryCM/Holder/Classes.lean"
+        line: 40
+      - name: "CapillaryCM.mem_momentSet"
+        file: "CapillaryCM/Holder/Sphere.lean"
+        line: 55
+      - name: "CapillaryCM.Path.neighborhood"
+        file: "CapillaryCM/Open.lean"
+        line: 54
+      - name: "CapillaryLp.FullDisk.range_iff_balanced"
+        file: "CapillaryCM/Full/Restricted.lean"
+        line: 83
+        verify_line: 1051
+        proof_dependencies: 13
+      - name: "CapillaryLp.FullDisk.inverse_of_kernel"
+        file: "CapillaryCM/Holder/Moment.lean"
+        line: 36
+      - name: "CapillaryCM.Path.closed"
+        file: "CapillaryCM/Closed.lean"
+        line: 49
+      - name: "CapillaryCM.Path.subsequence"
+        file: "CapillaryCM/Compactness.lean"
+        line: 101
+      - name: "CapillaryCM.Path.volume"
+        file: "CapillaryCM/Compactness.lean"
+        line: 80
+      - name: "CapillaryCM.HasVolume.positive_translation"
+        file: "CapillaryCM/Compactness.lean"
+        line: 55
+        verify_line: 1372
+        proof_dependencies: 4
+      - name: "CapillaryCM.Path.all_orders"
+        file: "CapillaryCM/Open.lean"
+        line: 107
+      - name: "CapillaryCM.Round.minkowski_inequality"
+        file: "CapillaryCM/Round/MixedIntegral.lean"
+        line: 43
+        verify_line: 1133
+        proof_dependencies: 20
+      - name: "CapillaryCM.Round.equality_by_log_concavity"
+        file: "CapillaryCM/Round/Equality.lean"
+        line: 39
+      - name: "CapillaryCM.Round.unique_support"
+        file: "CapillaryCM/Round/Equality.lean"
+        line: 57
+        verify_line: 998
+        proof_dependencies: 25
+      - name: "CapillaryCM.volumeSequence"
+        file: "CapillaryCM/VolumeSequence.lean"
+        line: 25
+      - name: "CapillaryCM.volumeSequence_ratios"
+        file: "CapillaryCM/VolumeSequence.lean"
+        line: 40
+      - name: "CapillaryCM.volumeSequence_5_2"
+        file: "CapillaryCM/VolumeSequence.lean"
+        line: 45
+        verify_line: 1154
+        proof_dependencies: 6
+      - name: "CapillaryCM.volumeSequence_equality"
+        file: "CapillaryCM/RatioEquality.lean"
+        line: 65
+        verify_line: 1161
+        proof_dependencies: 7
+      - name: "CapillaryCM.solid_homothetic_iff"
+        file: "CapillaryCM/Homothety.lean"
+        line: 77
+      - name: "CapillaryCM.volumeSequence_power"
+        file: "CapillaryCM/RatioEquality.lean"
+        line: 80
+      - name: "CapillaryCM.mixed_integral_power"
+        file: "CapillaryCM/GlobalAF.lean"
+        line: 50
+        verify_line: 1169
+        proof_dependencies: 20
+      - name: "CapillaryCM.Holder.moment_inverse_on_cap"
+        file: "CapillaryCM/Holder/OnCap.lean"
+        line: 64
+        verify_line: 1200
+        proof_dependencies: 18
+      - name: "CapillaryCM.Holder.moment_domain"
+        file: "CapillaryCM/Holder/MomentSpaces.lean"
+        line: 28
+      - name: "CapillaryCM.Holder.moment_target"
+        file: "CapillaryCM/Holder/MomentSpaces.lean"
+        line: 43
+      - name: "CapillaryCM.Holder.moment_phi_of_kernel"
+        file: "CapillaryCM/Holder/MomentPhi.lean"
+        line: 44
+      - name: "CapillaryCM.Holder.B₁"
+        file: "CapillaryCM/Holder/Classes.lean"
+        line: 70
+      - name: "CapillaryCM.Holder.B₂"
+        file: "CapillaryCM/Holder/Classes.lean"
+        line: 73
+      - name: "CapillaryCM.Holder.LocalPhi"
+        file: "CapillaryCM/Holder/Phi.lean"
+        line: 33
+      - name: "CapillaryCM.Holder.LocalPhi.solve"
+        file: "CapillaryCM/Holder/OnCap.lean"
+        line: 51
+      - name: "CapillaryCM.Holder.phi_derivative"
+        file: "CapillaryCM/Holder/Phi.lean"
+        line: 81
+      - name: "CapillaryCM.Holder.branch"
+        file: "CapillaryCM/Holder/Branch.lean"
+        line: 35
+      - name: "CapillaryCM.Path.closed_support"
+        file: "CapillaryCM/Closed.lean"
+        line: 28
+        verify_line: 1246
+        proof_dependencies: 44
+      - name: "CapillaryCM.LimitEquation.recover"
+        file: "CapillaryCM/LimitEquation.lean"
+        line: 112
+      - name: "CapillaryCM.limit_shift"
+        file: "CapillaryCM/LimitShift.lean"
+        line: 43
+      - name: "CapillaryCM.affine_translation"
+        file: "CapillaryCM/LimitShift.lean"
+        line: 28
+      - name: "CapillaryCM.Round.AffineRep.shift"
+        file: "CapillaryCM/LimitShift.lean"
+        line: 34
+      - name: "CapillaryCM.homotopy_solutions"
+        file: "CapillaryCM/Existence.lean"
+        line: 27
+        verify_line: 1389
+        proof_dependencies: 9
+      - name: "CapillaryCM.Path.support_lower_on_cap"
+        file: "CapillaryCM/UniformSupport.lean"
+        line: 64
+        verify_line: 1399
+        proof_dependencies: 5
+      - name: "CapillaryCM.Path.support_lower"
+        file: "CapillaryCM/UniformSupport.lean"
+        line: 39
+      - name: "CapillaryCM.Converges.supports"
+        file: "CapillaryCM/UniformSupport.lean"
+        line: 28
+      - name: "CapillaryLp.FullDisk.elementary_inverse"
+        file: "CapillaryCM/Full/Local.lean"
+        line: 62
+        verify_line: 1024
+        proof_dependencies: 4
+      - name: "CapillaryLp.FullDisk.moment_inverse"
+        file: "CapillaryCM/Holder/Moment.lean"
+        line: 57
+        verify_line: 1043
+        proof_dependencies: 7
+  - paper_ref: "Lemma 2.1"
+    page: 5
+    tex_lines: [375, 381]
+    tex_label: "lem:nudiffeo"
+    cited_from: "MWWX24"
+    declarations:
+      - name: "CapillaryCM.Round.lemma_2_1"
+        file: "CapillaryCM/Round/Inverse.lean"
+        line: 28
+        verify_line: 1078
+        proof_dependencies: 3
+      - name: "CapillaryCM.Round.normalInverse"
+        file: "CapillaryCM/Round/Inverse.lean"
+        line: 25
+  - paper_ref: "Lemma 2.2"
+    page: 5
+    tex_lines: [400, 407]
+    tex_label: "cap gauss param"
+    cited_from: "MWWX24"
+    declarations:
+      - name: "CapillaryCM.Round.lemma_2_2_position"
+        file: "CapillaryCM/Round/Inverse.lean"
+        line: 74
+        verify_line: 1082
+        proof_dependencies: 3
+      - name: "CapillaryCM.Round.lemma_2_2_boundary"
+        file: "CapillaryCM/Round/Inverse.lean"
+        line: 97
+        verify_line: 1086
+        proof_dependencies: 3
+      - name: "CapillaryCM.Round.lemma_2_2_radii"
+        file: "CapillaryCM/Round/Radii.lean"
+        line: 79
+        verify_line: 1090
+        proof_dependencies: 4
+      - name: "CapillaryCM.Round.reciprocal_curvature"
+        file: "CapillaryCM/Round/Radii.lean"
+        line: 94
+      - name: "CapillaryCM.principalRadii"
+        file: "CapillaryCM/Radii.lean"
+        line: 74
+      - name: "CapillaryCM.Round.radii_esymm"
+        file: "CapillaryCM/Round/Radii.lean"
+        line: 60
+  - paper_ref: "Definition 2.3"
+    page: 6
+    tex_lines: [409, 414]
+    declarations:
+      - name: "CapillaryCM.Round.CapillaryFunction"
+        file: "CapillaryCM/Round/Chart.lean"
+        line: 35
+      - name: "CapillaryCM.Round.necessary"
+        file: "CapillaryCM/Green/Balance.lean"
+        line: 78
+        verify_line: 710
+        proof_dependencies: 9
+      - name: "CapillaryCM.Round.green_formula"
+        file: "CapillaryCM/Green/Identity.lean"
+        line: 52
+      - name: "CapillaryCM.Round.minkowski_identity"
+        file: "CapillaryCM/Green/Minkowski.lean"
+        line: 60
+      - name: "CapillaryCM.Round.horizontal_tensor"
+        file: "CapillaryCM/Green/Balance.lean"
+        line: 49
+      - name: "CapillaryCM.Round.first_variation_identity"
+        file: "CapillaryCM/Round/HorizontalMoment.lean"
+        line: 38
+      - name: "CapillaryCM.Round.horizontal_moment_identity"
+        file: "CapillaryCM/Round/HorizontalMoment.lean"
+        line: 57
+        verify_line: 1422
+        proof_dependencies: 11
+      - name: "CapillaryCM.Realizes.balanced"
+        file: "CapillaryCM/Round/HorizontalMoment.lean"
+        line: 75
+        verify_line: 1434
+        proof_dependencies: 5
+  - paper_ref: "Lemma 2.4"
+    page: 6
+    tex_lines: [425, 431]
+    tex_label: "key-lemma-capillary-function"
+    cited_from: "MWWX24"
+    declarations:
+      - name: "CapillaryCM.Round.lemma_2_4"
+        file: "CapillaryCM/Round/Chart.lean"
+        line: 108
+        verify_line: 1095
+        proof_dependencies: 4
+      - name: "CapillaryCM.Round.Represents.tensor_eq"
+        file: "CapillaryCM/Round/Chart.lean"
+        line: 74
+  - paper_ref: "Theorem 2.5"
+    page: 6
+    tex_lines: [436, 440]
+    tex_label: "constr hyper from s"
+    tex_proof_lines: [[441, 450]]
+    declarations:
+      - name: "CapillaryCM.Round.theorem_2_5"
+        file: "CapillaryCM/Round/Operator.lean"
+        line: 96
+        verify_line: 720
+        proof_dependencies: 9
+      - name: "CapillaryCM.construction"
+        file: "CapillaryCM/Realization.lean"
+        line: 51
+      - name: "CapillaryCM.theorem_2_5_chart"
+        file: "CapillaryCM/GradientImage.lean"
+        line: 53
+      - name: "CapillaryCM.ghomi_cap"
+        file: "CapillaryCM/Ghomi.lean"
+        line: 109
+      - name: "CapillaryCM.homogeneous_image"
+        file: "CapillaryCM/GradientImage.lean"
+        line: 45
+      - name: "CapillaryCM.embedded_boundary"
+        file: "CapillaryCM/Ghomi.lean"
+        line: 36
+      - name: "CapillaryCM.tangent_body"
+        file: "CapillaryCM/Ghomi.lean"
+        line: 91
+  - paper_ref: "Theorem 3.1"
+    page: 6
+    tex_lines: [455, 457]
+    tex_label: "thm: frt"
+    tex_proof_lines: [[459, 537]]
+    declarations:
+      - name: "CapillaryCM.Round.theorem_3_1"
+        file: "CapillaryCM/Rank/Regularity.lean"
+        line: 140
+        verify_line: 738
+        proof_dependencies: 50
+      - name: "CapillaryCM.Round.FullRankConclusion"
+        file: "CapillaryCM/Rank/Theorem.lean"
+        line: 39
+      - name: "CapillaryCM.Round.smooth_sigma"
+        file: "CapillaryCM/Round/Estimates.lean"
+        line: 58
+      - name: "CapillaryCM.Round.theorem_3_1_classical"
+        file: "CapillaryCM/Rank/Theorem.lean"
+        line: 64
+      - name: "CapillaryCM.Round.RankData.dichotomy"
+        file: "CapillaryCM/Rank/Dichotomy.lean"
+        line: 116
+      - name: "CapillaryCM.Round.eq_3_1"
+        file: "CapillaryCM/Rank/Rim.lean"
+        line: 91
+      - name: "CapillaryCM.Round.RankData.eq_3_2"
+        file: "CapillaryCM/Rank/Boundary.lean"
+        line: 117
+        verify_line: 1377
+        proof_dependencies: 11
+      - name: "CapillaryCM.Round.Internal.full_rank"
+        file: "CapillaryCM/Rank/Regularity.lean"
+        line: 128
+        verify_line: 730
+        proof_dependencies: 7
+      - name: "CapillaryCM.Round.regularity_three"
+        file: "CapillaryCM/Rank/Regularity.lean"
+        line: 106
+      - name: "CapillaryCM.FRT.BallEq.spherical_viscosity"
+        file: "CapillaryCM/Rank/Spherical.lean"
+        line: 117
+      - name: "CapillaryCM.FRT.BallEq.strong_minimum"
+        file: "CapillaryCM/Rank/Minimum.lean"
+        line: 169
+      - name: "CapillaryCM.Round.RankData.step_one"
+        file: "CapillaryCM/Rank/Boundary.lean"
+        line: 188
+      - name: "CapillaryCM.FRT.BallEq.choose_test"
+        file: "CapillaryCM/Rank/Choice.lean"
+        line: 45
+      - name: "CapillaryCM.FRT.BallEq.compare_geodesic"
+        file: "CapillaryCM/Rank/Comparison.lean"
+        line: 38
+      - name: "CapillaryCM.Round.parallel_exists"
+        file: "CapillaryCM/Rank/Parallel.lean"
+        line: 75
+      - name: "CapillaryCM.Round.geodesic_tensor"
+        file: "CapillaryCM/Rank/Inward.lean"
+        line: 71
+      - name: "CapillaryCM.Round.RankData.boundary_positive"
+        file: "CapillaryCM/Rank/Dichotomy.lean"
+        line: 84
+      - name: "CapillaryCM.Round.definite_somewhere"
+        file: "CapillaryCM/Rank/SupportMinimum.lean"
+        line: 85
+      - name: "CapillaryCM.Round.affine_rank"
+        file: "CapillaryCM/Rank/Apply.lean"
+        line: 70
+      - name: "CapillaryCM.Round.data_log_condition"
+        file: "CapillaryCM/Rank/Apply.lean"
+        line: 38
+      - name: "CapillaryCM.Round.AffineRep.cap_of_rank"
+        file: "CapillaryCM/Rank/Apply.lean"
+        line: 54
+      - name: "CapillaryCM.Round.mixed_entry_zero"
+        file: "CapillaryCM/Rank/Frame.lean"
+        line: 187
+      - name: "CapillaryCM.Round.RankData.principal_conormal"
+        file: "CapillaryCM/Rank/Boundary.lean"
+        line: 70
+      - name: "CapillaryCM.Round.TangentFrame.diagonalize"
+        file: "CapillaryCM/Round/RimSpace.lean"
+        line: 38
+      - name: "CapillaryCM.Round.TangentFrame.exists_principal"
+        file: "CapillaryCM/Rank/Frame.lean"
+        line: 149
+      - name: "CapillaryCM.Round.TangentFrame.contraction"
+        file: "CapillaryCM/Rank/Frame.lean"
+        line: 113
+      - name: "CapillaryCM.Round.TangentFrame.euler"
+        file: "CapillaryCM/Rank/Frame.lean"
+        line: 132
+      - name: "CapillaryCM.Round.RankData.eq_3_2_split"
+        file: "CapillaryCM/Rank/Boundary.lean"
+        line: 85
+      - name: "CapillaryCM.Round.RankData.eq_3_2_sum"
+        file: "CapillaryCM/Rank/Boundary.lean"
+        line: 101
+      - name: "CapillaryCM.Round.RankData.radial_nonneg"
+        file: "CapillaryCM/Rank/Boundary.lean"
+        line: 167
+      - name: "CapillaryCM.Round.RankData.tangent_nonneg"
+        file: "CapillaryCM/Rank/Boundary.lean"
+        line: 178
+      - name: "CapillaryCM.Round.step_one_unit"
+        file: "CapillaryCM/Rank/Inward.lean"
+        line: 56
+  - paper_ref: "Lemma 4.1"
+    page: 8
+    tex_lines: [543, 548]
+    tex_label: "app: CW"
+    tex_proof_lines: [[549, 557]]
+    declarations:
+      - name: "CapillaryCM.Round.lemma_4_1_sup"
+        file: "CapillaryCM/Round/Section.lean"
+        line: 83
+        verify_line: 789
+        proof_dependencies: 4
+      - name: "CapillaryCM.Round.lemma_4_1_all"
+        file: "CapillaryCM/Round/Section.lean"
+        line: 57
+      - name: "CapillaryCM.Round.second_fundamental_forms"
+        file: "CapillaryCM/Round/BoundaryCurvature.lean"
+        line: 65
+      - name: "CapillaryCM.chou_wang"
+        file: "CapillaryCM/ChouWang.lean"
+        line: 144
+      - name: "CapillaryCM.Round.lemma_4_1_max"
+        file: "CapillaryCM/Round/MaximumRadius.lean"
+        line: 117
+      - name: "CapillaryCM.Round.edge_lip"
+        file: "CapillaryCM/Round/Section.lean"
+        line: 36
+  - paper_ref: "Lemma 4.2"
+    page: 9
+    tex_lines: [559, 563]
+    tex_label: "cap s bound to standard s bound"
+    tex_proof_lines: [[564, 574]]
+    declarations:
+      - name: "CapillaryCM.Round.lemma_4_2"
+        file: "CapillaryCM/Round/Support.lean"
+        line: 171
+        verify_line: 1100
+        proof_dependencies: 3
+      - name: "CapillaryCM.Round.radius_of_support"
+        file: "CapillaryCM/Round/RadiusBound.lean"
+        line: 42
+      - name: "CapillaryCM.Round.Supported.tilt"
+        file: "CapillaryCM/Round/Support.lean"
+        line: 56
+      - name: "CapillaryCM.Round.tilt_decomposition"
+        file: "CapillaryCM/Round/Directions.lean"
+        line: 60
+  - paper_ref: "Lemma 4.3"
+    page: 9
+    tex_lines: [576, 580]
+    tex_label: "steiner"
+    tex_proof_lines: [[583, 651]]
+    declarations:
+      - name: "CapillaryCM.Round.lemma_4_3"
+        file: "CapillaryCM/Round/Center.lean"
+        line: 140
+        verify_line: 794
+        proof_dependencies: 16
+      - name: "CapillaryCM.Round.entropy_variations"
+        file: "CapillaryCM/Round/Entropy.lean"
+        line: 42
+        verify_line: 1104
+        proof_dependencies: 5
+      - name: "CapillaryCM.Center.Admissible"
+        file: "CapillaryCM/Center/Entropy.lean"
+        line: 16
+      - name: "CapillaryCM.Center.derivative_limit"
+        file: "CapillaryCM/Center/MomentLimit.lean"
+        line: 70
+      - name: "CapillaryCM.Round.Supported.zero_volume_of_opposite"
+        file: "CapillaryCM/Round/Support.lean"
+        line: 116
+      - name: "CapillaryCM.Round.Doubled.interior_base"
+        file: "CapillaryCM/Round/Mirror.lean"
+        line: 140
+      - name: "CapillaryCM.Center.boundary_sign"
+        file: "CapillaryCM/Center/Sign.lean"
+        line: 55
+      - name: "CapillaryCM.Center.min_inside"
+        file: "CapillaryCM/Center/Boundary.lean"
+        line: 37
+      - name: "CapillaryCM.Center.functional_D2_pos"
+        file: "CapillaryCM/Center/Hessian.lean"
+        line: 43
+      - name: "CapillaryCM.Center.Centered.strict_min"
+        file: "CapillaryCM/Center/Hessian.lean"
+        line: 76
+  - paper_ref: "Theorem 4.4"
+    page: 11
+    tex_lines: [653, 658]
+    tex_label: "steiner2"
+    tex_proof_lines: [[659, 688]]
+    declarations:
+      - name: "CapillaryCM.Round.theorem_4_4"
+        file: "CapillaryCM/Round/WeakBody.lean"
+        line: 122
+        verify_line: 811
+        proof_dependencies: 17
+      - name: "CapillaryCM.Round.Internal.weak_body"
+        file: "CapillaryCM/Round/WeakBody.lean"
+        line: 106
+      - name: "CapillaryCM.Round.weak_support_limits"
+        file: "CapillaryCM/Round/WeakBody.lean"
+        line: 55
+        verify_line: 992
+        proof_dependencies: 5
+      - name: "CapillaryCM.Round.Approximation.hypersurface"
+        file: "CapillaryCM/Round/Approximation.lean"
+        line: 86
+      - name: "CapillaryCM.Surface.construction"
+        file: "CapillaryCM/Surface/Construction.lean"
+        line: 35
+      - name: "CapillaryCM.Round.Approximation.rim_limit"
+        file: "CapillaryCM/Round/Limit.lean"
+        line: 87
+      - name: "CapillaryCM.Round.Approximation.base_interior"
+        file: "CapillaryCM/Round/Limit.lean"
+        line: 114
+      - name: "CapillaryCM.Center.Inside.opposite_pos"
+        file: "CapillaryCM/Center/Geometry.lean"
+        line: 84
+  - paper_ref: "Remark 4.5"
+    page: 12
+    tex_lines: [690, 724]
+    declarations:
+      - name: "CapillaryCM.Round.remark_4_5_identity"
+        file: "CapillaryCM/Round/SymmetricBase.lean"
+        line: 52
+      - name: "CapillaryCM.Round.remark_4_5"
+        file: "CapillaryCM/Round/SymmetricBase.lean"
+        line: 61
+        verify_line: 829
+        proof_dependencies: 4
+  - paper_ref: "Lemma 4.6"
+    page: 13
+    tex_lines: [727, 733]
+    tex_label: "upper support func bound"
+    tex_proof_lines: [[734, 797]]
+    declarations:
+      - name: "CapillaryCM.Round.lemma_4_6"
+        file: "CapillaryCM/Round/Estimates.lean"
+        line: 89
+        verify_line: 1110
+        proof_dependencies: 10
+      - name: "CapillaryCM.Round.lemma_4_6_top"
+        file: "CapillaryCM/Round/Estimates.lean"
+        line: 102
+        verify_line: 834
+        proof_dependencies: 11
+      - name: "CapillaryCM.Family.lemma_4_6"
+        file: "CapillaryCM/SupportUpper.lean"
+        line: 129
+        verify_line: 1360
+        proof_dependencies: 4
+      - name: "CapillaryCM.first_integral"
+        file: "CapillaryCM/SupportUpper.lean"
+        line: 104
+      - name: "CapillaryCM.horizontal_maximum"
+        file: "CapillaryCM/SupportUpper.lean"
+        line: 37
+      - name: "CapillaryCM.interior_maximum"
+        file: "CapillaryCM/SupportUpper.lean"
+        line: 72
+      - name: "CapillaryCM.patch_area"
+        file: "CapillaryCM/SphericalPatch.lean"
+        line: 72
+      - name: "CapillaryCM.volume_lower"
+        file: "CapillaryCM/VolumeLower.lean"
+        line: 58
+      - name: "CapillaryCM.volume_widths"
+        file: "CapillaryCM/Widths.lean"
+        line: 94
+      - name: "CapillaryCM.centroid_ball"
+        file: "CapillaryCM/Centroid.lean"
+        line: 115
+      - name: "CapillaryCM.inscribed_cap"
+        file: "CapillaryCM/InscribedCap.lean"
+        line: 57
+      - name: "CapillaryCM.Round.steiner_pos"
+        file: "CapillaryCM/Round/Center.lean"
+        line: 158
+      - name: "CapillaryCM.Round.AffineRep.positive_at_center"
+        file: "CapillaryCM/SmoothSupport.lean"
+        line: 27
+      - name: "CapillaryCM.Center.square_unique_anywhere"
+        file: "CapillaryCM/Center/Unique.lean"
+        line: 69
+      - name: "CapillaryCM.Family.support_bound"
+        file: "CapillaryCM/SupportUpper.lean"
+        line: 113
+      - name: "CapillaryCM.Family.determinant_support_bound"
+        file: "CapillaryCM/InscribedCap.lean"
+        line: 115
+  - paper_ref: "Remark 4.7"
+    page: 15
+    tex_lines: [798, 800]
+    tex_label: "rem: max s"
+    declarations:
+      - name: "CapillaryCM.Round.remark_4_7"
+        file: "CapillaryCM/Round/DerivativeBounds.lean"
+        line: 30
+        verify_line: 1121
+        proof_dependencies: 3
+      - name: "CapillaryCM.remark_4_7"
+        file: "CapillaryCM/SupportMaximum.lean"
+        line: 129
+      - name: "CapillaryCM.outside_support"
+        file: "CapillaryCM/SupportMaximum.lean"
+        line: 84
+      - name: "CapillaryCM.MaxDirection.vertical_zero"
+        file: "CapillaryCM/SupportMaximum.lean"
+        line: 106
+  - paper_ref: "Lemma 4.8"
+    page: 15
+    tex_lines: [802, 804]
+    tex_label: "upper grad support func bound"
+    tex_proof_lines: [[805, 815]]
+    declarations:
+      - name: "CapillaryCM.Round.lemma_4_8"
+        file: "CapillaryCM/Round/Gradient.lean"
+        line: 140
+        verify_line: 846
+        proof_dependencies: 13
+      - name: "CapillaryCM.radial_interior"
+        file: "CapillaryCM/RadialMaximum.lean"
+        line: 53
+      - name: "CapillaryCM.radial_rim"
+        file: "CapillaryCM/RadialMaximum.lean"
+        line: 66
+      - name: "CapillaryCM.Round.rim_invariant"
+        file: "CapillaryCM/Round/PrincipalFrame.lean"
+        line: 51
+      - name: "CapillaryCM.Round.rim_principal_basis"
+        file: "CapillaryCM/Round/PrincipalFrame.lean"
+        line: 63
+      - name: "CapillaryCM.Round.rimVector_orthonormal"
+        file: "CapillaryCM/Round/RimSpace.lean"
+        line: 54
+      - name: "CapillaryCM.Round.rho_principal"
+        file: "CapillaryCM/Round/Gradient.lean"
+        line: 66
+      - name: "CapillaryCM.Round.tangential_derivatives"
+        file: "CapillaryCM/Round/Gradient.lean"
+        line: 72
+      - name: "CapillaryCM.Round.rho_rim"
+        file: "CapillaryCM/Round/Gradient.lean"
+        line: 88
+      - name: "CapillaryCM.Round.rho_rim_sq"
+        file: "CapillaryCM/Round/Gradient.lean"
+        line: 105
+      - name: "CapillaryCM.Round.rho_interior"
+        file: "CapillaryCM/Round/Gradient.lean"
+        line: 49
+  - paper_ref: "Lemma 4.9"
+    page: 16
+    tex_lines: [819, 821]
+    tex_label: "sigma 1 bound"
+    tex_proof_lines: [[822, 854]]
+    declarations:
+      - name: "CapillaryCM.Round.lemma_4_9"
+        file: "CapillaryCM/Round/DerivativeBounds.lean"
+        line: 51
+        verify_line: 860
+        proof_dependencies: 2
+      - name: "CapillaryCM.Family.lemma_4_9"
+        file: "CapillaryCM/Trace.lean"
+        line: 121
+      - name: "CapillaryCM.Family.max_trace"
+        file: "CapillaryCM/Trace.lean"
+        line: 75
+  - paper_ref: "Proposition 4.10"
+    page: 17
+    tex_lines: [857, 859]
+    tex_label: "prop: reg estim 2"
+    tex_proof_lines: [[861, 864]]
+    declarations:
+      - name: "CapillaryCM.Round.proposition_4_10"
+        file: "CapillaryCM/Round/DerivativeBounds.lean"
+        line: 79
+        verify_line: 863
+        proof_dependencies: 29
+      - name: "CapillaryCM.SmoothFamily.proposition_4_10"
+        file: "CapillaryCM/Higher.lean"
+        line: 56
+      - name: "CapillaryCM.SmoothFamily.holder"
+        file: "CapillaryCM/Bounds.lean"
+        line: 81
+      - name: "CapillaryCM.SmoothFamily.regularity"
+        file: "CapillaryCM/Higher.lean"
+        line: 40
+      - name: "CapillaryCM.Round.SupportBounds"
+        file: "CapillaryCM/CapEstimates.lean"
+        line: 28
+      - name: "CapillaryCM.Round.SupportBounds.first"
+        file: "CapillaryCM/CapEstimates.lean"
+        line: 61
+      - name: "CapillaryCM.Normalized.centered_surface"
+        file: "CapillaryCM/SmoothSupport.lean"
+        line: 36
+      - name: "CapillaryCM.Family.cap_estimates"
+        file: "CapillaryCM/CapEstimates.lean"
+        line: 36
+      - name: "CapillaryCM.Family.uniform_c2"
+        file: "CapillaryCM/CapEstimates.lean"
+        line: 78
+        verify_line: 1333
+        proof_dependencies: 26
+      - name: "CapillaryCM.Family.jet_bound"
+        file: "CapillaryCM/Gradient.lean"
+        line: 77
+        verify_line: 1365
+        proof_dependencies: 6
+  - paper_ref: "Lemma 5.1"
+    page: 17
+    tex_lines: [872, 876]
+    tex_label: "non-collapsing En+1 dirc"
+    tex_proof_lines: [[877, 900]]
+    declarations:
+      - name: "CapillaryCM.Round.lemma_5_1"
+        file: "CapillaryCM/Round/Height.lean"
+        line: 50
+        verify_line: 1125
+        proof_dependencies: 7
+      - name: "CapillaryCM.Round.selection"
+        file: "CapillaryCM/Round/FlatLimit.lean"
+        line: 37
+      - name: "CapillaryCM.Round.Flat.vertical_diff"
+        file: "CapillaryCM/Round/FlatFace.lean"
+        line: 59
+      - name: "CapillaryCM.Round.exposed_derivative"
+        file: "CapillaryCM/Round/FlatFace.lean"
+        line: 77
+      - name: "CapillaryCM.Round.flat_singleton"
+        file: "CapillaryCM/Round/FlatFace.lean"
+        line: 88
+      - name: "CapillaryCM.Round.mixed_noncollapse"
+        file: "CapillaryCM/Round/Noncollapse.lean"
+        line: 68
+  - paper_ref: "Theorem 5.2"
+    page: 17
+    tex_lines: [903, 905]
+    tex_label: "lower support bound steiner"
+    tex_proof_lines: [[906, 914]]
+    declarations:
+      - name: "CapillaryCM.Round.theorem_5_2"
+        file: "CapillaryCM/Round/Volume.lean"
+        line: 98
+        verify_line: 893
+        proof_dependencies: 16
+      - name: "CapillaryCM.cone_volume"
+        file: "CapillaryCM/Cone.lean"
+        line: 67
+      - name: "CapillaryCM.maximal_inball"
+        file: "CapillaryCM/Inball.lean"
+        line: 23
+      - name: "CapillaryCM.shear_of_cone"
+        file: "CapillaryCM/Shear.lean"
+        line: 46
+      - name: "CapillaryCM.shear_preserving"
+        file: "CapillaryCM/Shear.lean"
+        line: 54
+      - name: "CapillaryCM.cone_section"
+        file: "CapillaryCM/ConeSection.lean"
+        line: 58
+      - name: "CapillaryCM.cone_integral"
+        file: "CapillaryCM/Cone.lean"
+        line: 31
+  - paper_ref: "Theorem 5.3"
+    page: 18
+    tex_lines: [917, 935]
+    tex_label: "homotopy path"
+    tex_proof_lines: [[936, 980]]
+    declarations:
+      - name: "CapillaryCM.theorem_5_3"
+        file: "CapillaryCM/PathTheorem.lean"
+        line: 53
+        verify_line: 910
+        proof_dependencies: 27
+      - name: "CapillaryCM.path_with_minimum"
+        file: "CapillaryCM/PathTheorem.lean"
+        line: 26
+      - name: "CapillaryCM.path_strict_root"
+        file: "CapillaryCM/StrictPath.lean"
+        line: 88
+      - name: "CapillaryCM.capPath_bounds"
+        file: "CapillaryCM/PathBound.lean"
+        line: 90
+      - name: "CapillaryCM.Homotopy.minimizes"
+        file: "CapillaryCM/PathMinimum.lean"
+        line: 39
+      - name: "CapillaryCM.Center.fatou"
+        file: "CapillaryCM/Center/Continuity.lean"
+        line: 40
+      - name: "CapillaryCM.Center.competitor_limit"
+        file: "CapillaryCM/Center/Continuity.lean"
+        line: 66
+      - name: "CapillaryCM.Center.continuous_center"
+        file: "CapillaryCM/Center/Continuity.lean"
+        line: 110
+      - name: "CapillaryCM.path_translation_bound"
+        file: "CapillaryCM/PathBound.lean"
+        line: 42
+      - name: "CapillaryCM.capPath_first"
+        file: "CapillaryCM/StrictPath.lean"
+        line: 28
+      - name: "CapillaryCM.capPath_last"
+        file: "CapillaryCM/StrictPath.lean"
+        line: 80
+  - paper_ref: "Lemma 5.4"
+    page: 20
+    tex_lines: [1004, 1006]
+    tex_label: "trivial kernel CM case"
+    tex_proof_lines: [[1007, 1031]]
+    declarations:
+      - name: "CapillaryCM.Round.lemma_5_4"
+        file: "CapillaryCM/Round/Kernel.lean"
+        line: 51
+        verify_line: 968
+        proof_dependencies: 13
+      - name: "CapillaryCM.Round.capillary_af"
+        file: "CapillaryCM/Round/LocalInequality.lean"
+        line: 34
+        verify_line: 941
+        proof_dependencies: 26
+      - name: "CapillaryCM.Round.linearized_Qk"
+        file: "CapillaryCM/Round/FirstVariation.lean"
+        line: 70
+        verify_line: 938
+        proof_dependencies: 2
+      - name: "CapillaryCM.lifted_kernel"
+        file: "CapillaryCM/Kernel.lean"
+        line: 78
+      - name: "CapillaryCM.Round.discriminant_permutations"
+        file: "CapillaryCM/Round/Discriminant.lean"
+        line: 30
+      - name: "CapillaryCM.Round.Qk_eq"
+        file: "CapillaryCM/Round/Discriminant.lean"
+        line: 63
+        verify_line: 982
+        proof_dependencies: 1
+      - name: "CapillaryCM.Round.Qpair_zero"
+        file: "CapillaryCM/Round/Kernel.lean"
+        line: 44
+      - name: "CapillaryCM.Round.Qk_scale"
+        file: "CapillaryCM/Round/Kernel.lean"
+        line: 30
+      - name: "CapillaryCM.Round.AffineRep.kernel_iff"
+        file: "CapillaryCM/Round/Linearization.lean"
+        line: 58
+      - name: "CapillaryCM.self_adjoint"
+        file: "CapillaryCM/Translations.lean"
+        line: 90
+      - name: "CapillaryCM.Round.kernel_iff"
+        file: "CapillaryCM/Round/Kernel.lean"
+        line: 81
+        verify_line: 1194
+        proof_dependencies: 5
+      - name: "CapillaryCM.Alexandrov.disk_inequality"
+        file: "CapillaryCM/Alexandrov/Disk.lean"
+        line: 45
+      - name: "CapillaryCM.Alexandrov.chart_pair"
+        file: "CapillaryCM/Alexandrov/Coordinates.lean"
+        line: 41
+      - name: "CapillaryCM.Alexandrov.Reference.identity"
+        file: "CapillaryCM/Alexandrov/Reference.lean"
+        line: 44
+      - name: "CapillaryCM.Alexandrov.two_bound"
+        file: "CapillaryCM/Alexandrov/Mixed.lean"
+        line: 67
+      - name: "CapillaryCM.Alexandrov.Elliptic.orthogonal"
+        file: "CapillaryCM/Alexandrov/Orthogonal.lean"
+        line: 41
+      - name: "CapillaryCM.Alexandrov.Interval.one_direction"
+        file: "CapillaryCM/Alexandrov/IntervalIndex.lean"
+        line: 82
+      - name: "CapillaryCM.Round.capillary_af_acute"
+        file: "CapillaryCM/Round/LocalAF.lean"
+        line: 90
+        verify_line: 1190
+        proof_dependencies: 3
+      - name: "CapillaryCM.Round.Qpair_symmetric"
+        file: "CapillaryCM/Round/Adjoint.lean"
+        line: 39
+      - name: "CapillaryCM.Round.self_adjoint"
+        file: "CapillaryCM/Round/Adjoint.lean"
+        line: 58
+      - name: "CapillaryCM.Round.linearized_balanced"
+        file: "CapillaryCM/Round/Adjoint.lean"
+        line: 70
+        verify_line: 1238
+        proof_dependencies: 7
