@@ -83,9 +83,7 @@ The [proof guide](PROOFS.md) covers all 23 numbered items. The [source record](f
 
 ## Formalization Notes
 
-### Theorem 1.1
-
-In §5 we prove [Theorem 1.1 for smooth data and acute contact angles](CapillaryCM/Statements.lean#L26). For $C^2$ data and $0<\theta\leq\pi/2$, the paper cites [Mei, Wang and Weng](https://doi.org/10.1016/j.aim.2025.110230). The [supplement](CapillaryCM/Minkowski.lean) proves [Theorem 1.1](CapillaryCM/Minkowski/SmoothCase.lean#L81) in this generality. For smooth hypersurfaces the two definitions of the [principal curvatures agree](CapillaryCM/Minkowski/SmoothCase.lean#L46), including multiplicities.
+No comments.
 
 ## Build and Verification
 
