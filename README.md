@@ -25,9 +25,17 @@ Lean 4 (`v4.37.0`) formalization of *Capillary Christoffel–Minkowski problem* 
 
 ## Architecture
 
-For $0<\theta<\pi/2$ and $1\leq k<n$, we prescribe the $k$-th elementary symmetric function of the principal radii of curvature. Write $\tau[s]=\bar{\nabla}^2s+s\bar{g}$. In Theorems 1.2 and 1.3, the prescribed function $\phi$ is smooth and positive on $\mathcal C_\theta$ and satisfies $\tau[\phi^{-1/k}]\geq0$.
+For $0\lt \theta\lt \pi/2$ and $1\leq k\lt n$, we prescribe the $k$-th elementary symmetric function of the principal radii of curvature. Write $\tau[s]=\bar{\nabla}^2s+s\bar{g}$. In Theorems 1.2 and 1.3, the prescribed function $\phi$ is smooth and positive on $\mathcal C_\theta$ and satisfies $\tau[\phi^{-1/k}]\geq 0$.
 
-- [**Theorem 1.2**](CapillaryCM/FirstCases.lean#L30) · If [the datum is horizontally even](CapillaryCM/CapData.lean#L43) and $\bar{\nabla}_\mu\phi^{-1/k}\leq\cot\theta\thinspace \phi^{-1/k}$ on the boundary, there is a unique smooth, strictly convex capillary hypersurface with [horizontally even support function](CapillaryCM/Geometry.lean#L32).
+- [**Theorem 1.2**](CapillaryCM/FirstCases.lean#L30) · If [the datum is horizontally even](CapillaryCM/CapData.lean#L43) and
+
+  <div align="center">
+
+  $\displaystyle \bar{\nabla}_\mu\phi^{-1/k}\leq \cot\theta\thinspace \phi^{-1/k}$
+
+  </div>
+
+  on the boundary, there is a unique smooth, strictly convex capillary hypersurface with [horizontally even support function](CapillaryCM/Geometry.lean#L32).
 - [**Theorem 1.3**](CapillaryCM/Main.lean#L27) · If [the horizontal moments of the datum vanish](CapillaryCM/CapData.lean#L49) and equality holds in the boundary condition, there is a smooth, strictly convex capillary hypersurface. It is [unique up to horizontal translation](CapillaryCM/FirstCases.lean#L39).
 
 ## Source Correspondence
@@ -49,7 +57,7 @@ The [proof guide](PROOFS.md) covers all 23 numbered items. The [source record](f
 <details>
 <summary>§3 · The full rank theorem, pp. 6–8</summary>
 
-- [Theorem 3.1](CapillaryCM/Rank/Regularity.lean#L140) · For $0<\theta<\pi/2$, let $s$ be a smooth capillary solution satisfying the hypotheses of the full rank theorem. The [smallest eigenvalue](CapillaryCM/Rank/Eigenvalue.lean#L31) of $\tau^\sharp[s]$ either vanishes identically or is positive everywhere. If $s>0$, only the second alternative is possible.
+- [Theorem 3.1](CapillaryCM/Rank/Regularity.lean#L140) · For $0\lt \theta\lt \pi/2$, let $s$ be a smooth capillary solution satisfying the hypotheses of the full rank theorem. The [smallest eigenvalue](CapillaryCM/Rank/Eigenvalue.lean#L31) of $\tau^\sharp[s]$ either vanishes identically or is positive everywhere. If $s\gt 0$, only the second alternative is possible.
 - [Viscosity inequality](CapillaryCM/Rank/Spherical.lean#L117) · [Strong minimum principle](CapillaryCM/Rank/Minimum.lean#L169) · [(3.1)](CapillaryCM/Rank/Rim.lean#L91) · [First equality in (3.2)](CapillaryCM/Rank/Boundary.lean#L85) · [Second equality in (3.2)](CapillaryCM/Rank/Boundary.lean#L101) · [Comparison on the annulus](CapillaryCM/Rank/Comparison.lean#L38) · [Boundary contradiction](CapillaryCM/Rank/Dichotomy.lean#L84).
 
 </details>
@@ -59,7 +67,7 @@ The [proof guide](PROOFS.md) covers all 23 numbered items. The [source record](f
 
 - [Lemma 4.1](CapillaryCM/Round/Section.lean#L83) and [Lemma 4.2](CapillaryCM/Round/Support.lean#L171) · The inner and outer radii of the base and a bound for the ordinary support function.
 - [Lemma 4.3](CapillaryCM/Round/Center.lean#L140) · Existence and uniqueness of the minimizing translation for [the three choices of the integrand](CapillaryCM/Center/Entropy.lean#L16). See also the [first and second variations](CapillaryCM/Round/Entropy.lean#L42).
-- [Theorem 4.4](CapillaryCM/Round/WeakBody.lean#L122) · For $0<\theta<\pi/2$ and a smooth positive capillary function $h$ with $\tau[h]\geq0$, we construct the convex body and prove uniqueness of the minimizing translation. See the [Hausdorff limits](CapillaryCM/Round/WeakBody.lean#L55) of the bodies and their bases.
+- [Theorem 4.4](CapillaryCM/Round/WeakBody.lean#L122) · For $0\lt \theta\lt \pi/2$ and a smooth positive capillary function $h$ with $\tau[h]\geq 0$, we construct the convex body and prove uniqueness of the minimizing translation. See the [Hausdorff limits](CapillaryCM/Round/WeakBody.lean#L55) of the bodies and their bases.
 - [Remark 4.5](CapillaryCM/Round/SymmetricBase.lean#L61) · The Steiner point of the reflected body when the base is origin-symmetric.
 - [Lemma 4.6](CapillaryCM/Round/Estimates.lean#L89) and [Remark 4.7](CapillaryCM/Round/DerivativeBounds.lean#L30) · The upper bound for the support function, the [two-sided bound after translation](CapillaryCM/Round/Estimates.lean#L102) for $k=n$, and the possible directions of maximum support.
 - [Lemma 4.8](CapillaryCM/Round/Gradient.lean#L140), [Lemma 4.9](CapillaryCM/Round/DerivativeBounds.lean#L51) and [Proposition 4.10](CapillaryCM/Round/DerivativeBounds.lean#L79) · Estimates for the gradient, the trace and the higher derivatives.
@@ -72,7 +80,7 @@ The [proof guide](PROOFS.md) covers all 23 numbered items. The [source record](f
 - [Lemma 5.1](CapillaryCM/Round/Height.lean#L50) and [Theorem 5.2](CapillaryCM/Round/Volume.lean#L98) · Lower bounds for the height and the volume. The volume estimate uses the [volume of an oblique cone](CapillaryCM/Cone.lean#L67).
 - [Theorem 5.3](CapillaryCM/PathTheorem.lean#L53) · The [minimizing translations](CapillaryCM/PathTheorem.lean#L26) depend continuously on the parameter. The resulting path satisfies the horizontal moment conditions.
 - [Lemma 5.4](CapillaryCM/Round/Kernel.lean#L51) · Equality in the [local Aleksandrov–Fenchel inequality](CapillaryCM/Round/LocalInequality.lean#L34) determines the kernel of the [linearized operator](CapillaryCM/Round/FirstVariation.lean#L70).
-- The map $\Phi(s)=\sigma_k(\tau^\sharp[s])$ is [locally invertible in the spaces with zero horizontal moments](CapillaryCM/Holder/OnCap.lean#L64) and [in the even spaces](CapillaryCM/Holder/OnCap.lean#L77) at every $s$ with $\tau[s]>0$.
+- The map $\Phi(s)=\sigma_k(\tau^\sharp[s])$ is [locally invertible in the spaces with zero horizontal moments](CapillaryCM/Holder/OnCap.lean#L64) and [in the even spaces](CapillaryCM/Holder/OnCap.lean#L77) at every $s$ with $\tau[s]\gt 0$.
 - **The continuity method** · [The determinant](CapillaryCM/DeterminantPath.lean#L43), [even data](CapillaryCM/Even.lean#L82) and [general data](CapillaryCM/Existence.lean#L48). See [the normalized solvability set](CapillaryCM/Holder/Classes.lean#L40), [the even solvability set](CapillaryCM/Holder/Classes.lean#L45) and the [uniform lower bound for the normalized supports](CapillaryCM/Existence.lean#L27).
 - **Uniqueness** · The [ratios of mixed volumes](CapillaryCM/VolumeSequence.lean#L40), [(5.2)](CapillaryCM/VolumeSequence.lean#L45), the [integral inequality](CapillaryCM/Round/MixedIntegral.lean#L43) and [uniqueness up to translation](CapillaryCM/Round/Equality.lean#L57).
 
