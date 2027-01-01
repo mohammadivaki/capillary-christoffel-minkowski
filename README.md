@@ -29,9 +29,8 @@ For $0<\theta<\pi/2$ and $1\leq k<n$, we prescribe the $k$-th elementary symmetr
 
 - [**Theorem 1.2**](CapillaryCM/FirstCases.lean#L30) · If [the datum is horizontally even](CapillaryCM/CapData.lean#L43) and $\bar{\nabla}_\mu\phi^{-1/k}\leq\cot\theta\thinspace \phi^{-1/k}$ on the boundary, there is a unique smooth, strictly convex capillary hypersurface with [horizontally even support function](CapillaryCM/Geometry.lean#L32).
 - [**Theorem 1.3**](CapillaryCM/Main.lean#L27) · If [the horizontal moments of the datum vanish](CapillaryCM/CapData.lean#L49) and equality holds in the boundary condition, there is a smooth, strictly convex capillary hypersurface. It is [unique up to horizontal translation](CapillaryCM/FirstCases.lean#L39).
-- [**Theorem 1.1, smooth data and acute angle**](CapillaryCM/Statements.lean#L26) · For $k=n$, the argument in §5 proves existence and uniqueness up to horizontal translation for every smooth positive datum with vanishing horizontal moments.
 
-[CapillaryCM.lean](CapillaryCM.lean) imports the proofs in [CapillaryCM.Paper](CapillaryCM/Paper.lean) and the [supplement to Theorem 1.1](CapillaryCM/Minkowski.lean).
+For smooth data and acute contact angles, the [Lean formalization](CapillaryCM.lean) also proves [Theorem 1.1](CapillaryCM/Statements.lean#L26) ($k=n$), due to [Mei, Wang and Weng](https://doi.org/10.1016/j.aim.2025.110230).
 
 ## Source Correspondence
 
